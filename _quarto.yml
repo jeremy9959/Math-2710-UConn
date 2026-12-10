@@ -16,6 +16,9 @@ project:
     - homework/problems_20261015.md
     - homework/problems_20261022.md
     - homework/problems_20261029.md
+    - homework/problems_20261110.md
+    - homework/problems_20261117.md
+    - homework/problems_20261201.md
 website:
   title: "Math 2710: Transition to Higher Mathematics"
   navbar:
@@ -288,6 +291,64 @@ website:
             href: "notes/Chapter7/Ch7.1 (2).given.pdf"
           - text: "10222026"
             href: "notes/Chapter7/Ch7.3 (2).given.pdf"
+          - text: "11102026"
+            href: "notes/Chapter8/Ch8.1 (2).given.pdf"
+          - text: "11102026 (cont'd)"
+            href: "notes/Chapter8/Ch8.2 (2).pdf"
+          - text: "11102026 (cont'd)"
+            href: "notes/Chapter8/Ch8.3 (2).pdf"
+          - text: "11102026 (cont'd)"
+            href: "notes/Chapter8/Note Nov 10, 2026.pdf"
+          - text: "11172026"
+            href: "notes/Chapter10/Ch10.intro (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter10/Ch10.1 (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter10/Ch10.1b (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter10/Ch10.2 (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter10/Ch10.3 (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter10/Ch10.4 (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter10/Ch10.5 (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter10/RedBluePtsProblem (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter10/Sums of squares of Fibonacci numbers (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter10/The nth Fibonacci number is even if and only if n is a multiple of 3 (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter10/Note Nov 19, 2026.pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter3/Ch3.1a (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter3/Ch3.1b (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter3/Ch3.2 (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter3/Ch3.2.Example5Redo (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter3/Ch3.3 (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter3/Ch3.4 (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter3/Note Dec 1, 2026 (2).pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter3/Ch3.1-2.pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter3/Note Dec 1, 2026.pdf"
+          - text: "11172026 (cont'd)"
+            href: "notes/Chapter3/Note Dec 3, 2026.pdf"
+          - text: "12012026"
+            href: "notes/Chapter11/Ch11.1 (2).pdf"
+          - text: "12012026 (cont'd)"
+            href: "notes/Chapter11/Ch11.2 (2).pdf"
+          - text: "12012026 (cont'd)"
+            href: "notes/Chapter11/Ch11.3 (2).pdf"
+          - text: "12012026 (cont'd)"
+            href: "notes/Chapter11/Note Dec 8, 2026.pdf"
       - section: "Recommended Problems"
         contents:
           - text: "09012026"
@@ -314,6 +375,12 @@ website:
             href: homework/problems_20261022.md
           - text: "10292026"
             href: homework/problems_20261029.md
+          - text: "11102026"
+            href: homework/problems_20261110.md
+          - text: "11172026"
+            href: homework/problems_20261117.md
+          - text: "12012026"
+            href: homework/problems_20261201.md
       - section: "In Class Quizzes"
         contents:
           - text: "09032026"
@@ -330,10 +397,18 @@ website:
             href: quizzes/Worksheet4.1.pdf
           - text: "10222026"
             href: quizzes/Worksheet6.1.pdf
+          - text: "10292026"
+            href: quizzes/Worksheet7.1.pdf
+          - text: "11172026"
+            href: quizzes/Worksheet10.1.pdf
+          - text: "12032026"
+            href: quizzes/Worksheet3.1.pdf
       - section: "Exams"
         contents:
           - text: "Exam One"
             href: quizzes/Exam1.pdf
+          - text: "Exam Two"
+            href: quizzes/Exam2.pdf
 format:
   html:
     theme: cosmo
