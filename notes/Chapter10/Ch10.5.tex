@@ -1,0 +1,312 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  letterpaper,
+  DIV=11,
+  numbers=noendperiod]{scrartcl}
+
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else  
+    % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+% Make \paragraph and \subparagraph free-standing
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+
+\KOMAoption{captions}{tableheading}
+\makeatletter
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Table of contents}
+\else
+  \newcommand\contentsname{Table of contents}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{List of Figures}
+\else
+  \newcommand\listfigurename{List of Figures}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{List of Tables}
+\else
+  \newcommand\listtablename{List of Tables}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Figure}
+\else
+  \newcommand\figurename{Figure}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Table}
+\else
+  \newcommand\tablename{Table}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listing}
+\newcommand*\listoflistings{\listof{codelisting}{List of Listings}}
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\makeatletter
+\@ifpackageloaded{tcolorbox}{}{\usepackage[skins,breakable]{tcolorbox}}
+\makeatother
+\makeatletter
+\@ifundefined{shadecolor}{\definecolor{shadecolor}{rgb}{.97, .97, .97}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\makeatother
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same} % disable monospaced font for URLs
+\hypersetup{
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+\ifdefined\Shaded\renewenvironment{Shaded}{\begin{tcolorbox}[frame hidden, interior hidden, boxrule=0pt, borderline west={3pt}{0pt}{shadecolor}, breakable, enhanced, sharp corners]}{\end{tcolorbox}}\fi
+
+\hypertarget{fibonacci-numbers}{%
+\section{Fibonacci numbers}\label{fibonacci-numbers}}
+
+\hypertarget{fibonacci-numbers-1}{%
+\subsection{Fibonacci Numbers}\label{fibonacci-numbers-1}}
+
+\begin{figure}
+
+{\centering \includegraphics[width=2in,height=\textheight]{../../png/fibonacci.jpg}
+
+}
+
+\caption{Fibonacci}
+
+\end{figure}
+
+The Fibonacci numbers \(F_n\) are defined by a \emph{recursive} formula.
+The first two numbers are given by \(F_1=1\) and \(F_2=1\) and, for all
+\(n\ge 3\), \(F_n=F_{n-1}+F_{n-2}\).
+
+\[1,1,2,3,5,8,13,21,34,55,89,...\]
+
+\hypertarget{fibonacci-numbers-and-the-golden-ratio}{%
+\subsection{Fibonacci Numbers and the Golden
+Ratio}\label{fibonacci-numbers-and-the-golden-ratio}}
+
+See \href{https://youtu.be/U_ZHsk0-eF0}{Donald Duck in Mathmagic Land}
+(7 minute mark - 14 minute mark).
+
+\hypertarget{fibonacci-numbers-and-the-golden-ratio-1}{%
+\subsection{Fibonacci Numbers and the Golden
+Ratio}\label{fibonacci-numbers-and-the-golden-ratio-1}}
+
+The golden ratio \[
+\phi=\frac{1+\sqrt{5}}{2}
+\] is the larger root of the quadratic polynomial \(x^2-x-1=0\).
+
+\textbf{Proposition:} The ratio of successive Fibonacci numbers
+\(F_{n+1}/F_{n}\) converges to the Golden ratio.
+
+\hypertarget{some-data}{%
+\subsection{Some Data}\label{some-data}}
+
+\begin{verbatim}
+1       1       1.000000000
+1       2       2.000000000
+2       3       1.500000000
+3       5       1.666666667
+5       8       1.600000000
+8       13      1.625000000
+13      21      1.615384615
+21      34      1.619047619
+34      55      1.617647059
+55      89      1.618181818
+89      144     1.617977528
+144     233     1.618055556
+233     377     1.618025751
+377     610     1.618037135
+610     987     1.618032787
+\end{verbatim}
+
+\hypertarget{fibonacci-numbers-contd}{%
+\subsection{Fibonacci Numbers cont'd}\label{fibonacci-numbers-contd}}
+
+\textbf{Proposition:} \(F_{n+1}^2-F_{n}F_{n+1}-F_{n}^2=(-1)^{n}\).
+
+\begin{align*}
+3^2-(2)(3)-2^2&=-1 \\
+5^2-(3)(5)-3^2&=1 \\
+8^2-(5)(8)-5^2&=-1 \\
+\end{align*}
+
+\textbf{Corollary:} \(\lim_{n\to\infty}\frac{F_{n+1}}{F_{n}}=\phi\).
+
+\textbf{Proof:} Divide through by \(F_{n}^2\):
+
+\[
+(\frac{F_{n+1}}{F_{n}})^2-(\frac{F_{n+1}}{F_{n}})-1=\frac{(-1)^{n}}{F_{n}^2}
+\]
+
+The right hand side goes to zero, so \((F_{n+1}/F_{n})\) converges to a
+root of the polynomial which is greater than one.
+
+\hypertarget{proof-of-proposition}{%
+\subsection{Proof of proposition}\label{proof-of-proposition}}
+
+First check that \(F_{2}^2-F_{1}F_{2}-F_{1}^2=-1\), which is
+\(1^2-1-1=-1\) as we want.
+
+\begin{itemize}
+\tightlist
+\item
+  Now suppose that the formula holds for \(F_{n}\), so
+  \(F_{n}^2-F_{n}F_{n-1}-F_{n-1}^2=(-1)^{n-1}\).
+\item
+  Consider \(F_{n+1}^2-F_{n+1}F_{n}-F_{n}^2\).
+\item
+  Substitute \(F_{n+1}=F_{n}+F_{n-1}\) to get
+\end{itemize}
+
+\begin{multline*}
+(F_{n}+F_{n-1})^2-(F_{n}+F_{n-1})F_{n}-F_{n}^2 = \\ F_{n}^2+2F_{n}F_{n-1}+F_{n-1}^2-F_{n}^2-F_{n-1}F_{n}-F_{n}^2 
+\end{multline*}
+
+Then the right hand side of this equation is
+
+\[
+-F_{n}^2+F_{n}F_{n-1}+F_{n-1}^2= -(F_{n}^2-F_{n}F_{n-1}-F_{n-1}^2) =(-1)^{n}
+\]
+
+where we used the inductive hypothesis to in the second-to-last step.
+
+\hypertarget{related-video}{%
+\subsection{Related Video}\label{related-video}}
+
+\url{https://www.youtube.com/watch?v=339vGGvIPyM}
+
+\textbf{Proposition:} The \(n^{th}\) Fibonacci number \(F_{n}\) is
+divisible by \(2\) if and only if \(n\) is divisible by \(3\).
+
+\textbf{Proof:} We use strong induction. First, remember that
+\(F_{1}=1\), \(F_{2}=1\), and \(F_{n}=F_{n-1}+F_{n-2}\) for \(n>2\).
+Consider first the cases \(n=1\), \(n=2\), and \(n=3\). The result is
+true here since \(F_{1}\) and \(F_{2}\) are odd, but \(F_{3}=2\) is
+even.
+
+Now assume that the result is true for all \(k<n\) for some integer
+\(n>3\). (This is the \emph{inductive hypothesis}). In other words, we
+know that \(F_{k}\) is even if and only if \(k\) is divisible by \(3\)
+for all \(k<n\). We want to show that \(F_{n}\) is even if and only if
+\(n\) is divisible by \(3\).
+
+Looking at \(n\), there are three possibilities. Either \(n\) is
+divisible by \(3\), or \(n\equiv 1\pmod{3}\), or \(n\equiv 2\pmod{3}\).
+We consider each case in turn.
+
+If \(n\) is divisible by \(3\), then neither \(n-1\) nor \(n-2\) is
+divisible by \(3\). Therefore \(F_{n-1}\) and \(F_{n-2}\) are both odd
+by the inductive hypothesis. We see then that \[
+F_{n}=F_{n-1}+F_{n-2}
+\] is the sum of odd numbers so \(F_{n}\) is even.
+
+If \(n\equiv 1\pmod{3}\), then \(n-1\) is divisible by \(3\) but \(n-2\)
+is not. Therefore by the inductive hypothesis we have \(F_{n-1}\) is
+even and \(F_{n-2}\) is odd. Then \[
+F_{n}=F_{n-1}+F_{n-2}
+\] is the sum of an odd and an even number so \(F_{n}\) is odd.
+
+Finally, if \(n\equiv 2\) then \(n-1\) is not divisible by \(3\) but
+\(n-2\) is. So again we see that \(F_{n}\) is the sum of an odd and an
+even number so \(F_{n}\) is odd.
+
+We've shown by induction that \(F_{n}\) is even if \(3|n\) and odd if
+\(3\) does not divide \(n\), which is the desired result.
+
+
+
+\end{document}

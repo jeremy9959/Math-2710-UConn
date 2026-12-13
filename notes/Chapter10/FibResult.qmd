@@ -1,0 +1,24 @@
+**Proposition:** The $n^{th}$ Fibonacci number $F_{n}$ is divisible by $2$ if and only if $n$ is divisible by $3$.
+
+**Proof:** We use strong induction.  First, remember that $F_{1}=1$, $F_{2}=1$, and $F_{n}=F_{n-1}+F_{n-2}$ for $n>2$. Consider first the cases $n=1$, $n=2$, and $n=3$.  The result is true here since $F_{1}$ and $F_{2}$ are odd, but $F_{3}=2$ is even.
+
+Now assume that the result is true for all $k<n$ for some integer $n>3$.  (This is the *inductive hypothesis*).  In other words, we know that $F_{k}$ is even if and only if $k$ is divisible by $3$ for all $k<n$.  We want to show that $F_{n}$ is even if and only if $n$ is divisible by $3$.
+
+Looking at $n$, there are three possibilities.  Either $n$ is divisible by $3$, or $n\equiv 1\pmod{3}$, or $n\equiv 2\pmod{3}$.  We consider each case in turn.
+
+If $n$ is divisible by $3$, then neither $n-1$ nor $n-2$ is divisible by $3$.  Therefore $F_{n-1}$ and $F_{n-2}$ are both odd by the inductive hypothesis.  We see then that
+$$
+F_{n}=F_{n-1}+F_{n-2}
+$$ 
+is the sum of odd numbers so $F_{n}$ is even.
+
+If $n\equiv 1\pmod{3}$, then $n-1$ is divisible by $3$ but $n-2$ is not.  Therefore by the inductive hypothesis we have $F_{n-1}$ is even and $F_{n-2}$ is odd.  Then
+$$
+F_{n}=F_{n-1}+F_{n-2}
+$$
+is the sum of an odd and an even number so $F_{n}$ is odd.
+
+Finally, if $n\equiv 2$ then $n-1$ is not divisible by $3$ but $n-2$ is.  So again we see that $F_{n}$ is the sum of an odd and an even number so $F_{n}$ is odd.
+
+We've shown by induction that $F_{n}$ is even if $3|n$ and odd if $3$ does not divide $n$, which is the desired result.
+
